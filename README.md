@@ -27,7 +27,7 @@ Then open http://localhost:8765.
 
 - **Phone / WhatsApp number for the booking form:** `CLINIC` at the top of `script.js`.
 - **Clinic hours:** `SESSIONS` and `OPEN_DAYS` in `script.js`, plus the hours table in `index.html`.
-- **Doctor photos:** add `images/dr-vyshali.jpg` or `images/dr-sucharitha.jpg`. They appear automatically in place of the initials.
+- **Doctor photos:** `images/dr-*.jpeg|jpg`, referenced by `<img class="photo">` in each doctor card. If a file is missing, the card falls back to the initials. Per-photo crop tweaks are the `.photo-*` and `.av-*` rules in `styles.css`.
 
 ## Deploy
 
