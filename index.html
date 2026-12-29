@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=37">
+  <link rel="stylesheet" href="styles.css?v=42">
 
   <script type="application/ld+json">
   {
@@ -108,75 +108,53 @@
       <div class="hero-blob blob-2" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="pill"><span class="pill-dot"></span>Women · Children · Family medicine</p>
           <h1>Premier Hospital Expertise –<br class="hide-sm"> <em>Close to Community</em></h1>
-          <div class="hero-consults">
-            <a href="#appointment" class="consult-card consult-gyn" data-doctor="Dr. Vyshali H R (Obstetrics &amp; Gynaecology)">
-              <span class="consult-icon"><svg class="i"><use href="#i-heart"/></svg></span>
-              <span class="consult-text"><em>Consultation</em><strong>Gynaecology</strong><small>Dr. Vyshali H R</small></span>
-              <svg class="i consult-arrow"><use href="#i-arrow"/></svg>
-            </a>
-            <a href="#appointment" class="consult-card consult-gen" data-doctor="Dr. Channabasavanna G Halasagi (General Physician)">
-              <span class="consult-icon"><svg class="i"><use href="#i-steth"/></svg></span>
-              <span class="consult-text"><em>Consultation</em><strong>General medicine</strong><small>Dr. Channabasavanna G H</small></span>
-              <svg class="i consult-arrow"><use href="#i-arrow"/></svg>
-            </a>
-            <a href="#appointment" class="consult-card consult-kid" data-doctor="Dr. Sucharitha Gurram (Paediatrics)">
-              <span class="consult-icon"><svg class="i"><use href="#i-baby"/></svg></span>
-              <span class="consult-text"><em>Consultation</em><strong>Paediatrics</strong><small>Dr. Sucharitha Gurram</small></span>
-              <svg class="i consult-arrow"><use href="#i-arrow"/></svg>
-            </a>
-            <a href="#appointment" class="consult-card consult-uro" data-doctor="Dr. Nipun A C (Urology)">
-              <span class="consult-icon"><svg class="i"><use href="#i-drop"/></svg></span>
-              <span class="consult-text"><em>Consultation</em><strong>Urology</strong><small>Dr. Nipun A C</small></span>
-              <svg class="i consult-arrow"><use href="#i-arrow"/></svg>
-            </a>
-            <a href="#appointment" class="consult-card consult-neph" data-doctor="Dr. Rajesh Kiran (Nephrology)">
-              <span class="consult-icon"><svg class="i"><use href="#i-kidney"/></svg></span>
-              <span class="consult-text"><em>Consultation</em><strong>Nephrology</strong><small>Dr. Rajesh Kiran</small></span>
-              <svg class="i consult-arrow"><use href="#i-arrow"/></svg>
-            </a>
-            <a href="#appointment" class="consult-card consult-ortho" data-doctor="Dr. Santhosh Kiran (Orthopaedics)">
-              <span class="consult-icon"><svg class="i"><use href="#i-bone"/></svg></span>
-              <span class="consult-text"><em>Consultation</em><strong>Orthopaedics</strong><small>Dr. Santhosh Kiran</small></span>
-              <svg class="i consult-arrow"><use href="#i-arrow"/></svg>
-            </a>
-            <a href="#appointment" class="consult-card consult-plastic" data-doctor="Dr. Renuka Sathyamurthy (Plastic Surgery)">
-              <span class="consult-icon"><svg class="i"><use href="#i-sparkle"/></svg></span>
-              <span class="consult-text"><em>Consultation</em><strong>Plastic surgery</strong><small>Dr. Renuka Sathyamurthy</small></span>
-              <svg class="i consult-arrow"><use href="#i-arrow"/></svg>
-            </a>
+          <div class="hero-visual">
+            <figure class="hc hc-main"><img src="images/Font.jpeg" alt="Vyshali Healthcare clinic entrance, 6th Block, HMT Layout"></figure>
+            <div class="float-card hero-badge">
+              <span class="dot"></span>
+              <div>
+                <strong>OPD today</strong>
+                <span id="today-status">9 AM – 2 PM · 6 – 9 PM</span>
+              </div>
+            </div>
           </div>
           <div class="hero-actions">
             <a href="#appointment" class="btn btn-lg">Book an appointment<svg class="i"><use href="#i-arrow"/></svg></a>
             <div class="btn btn-lg btn-ghost call-pair"><svg class="i"><use href="#i-phone"/></svg><a href="tel:+919400777599">94007 77599</a><span aria-hidden="true"></span><a href="tel:+919400777199">94007 77199</a></div>
           </div>
-          <div class="hero-proof">
-            <div class="avatars" aria-hidden="true">
-              <span class="av av-photo av-vyshali"><img src="images/dr-vyshali.jpeg" alt=""></span>
-              <span class="av av-photo av-channa"><img src="images/dr-channabasavanna.jpg" alt=""></span>
-              <span class="av av-photo av-sucharitha"><img src="images/dr-sucharitha.jpeg" alt=""></span>
-              <span class="av av-photo av-rajesh"><img src="images/dr-rajesh-kiran.jpeg" alt=""></span>
-              <span class="av av-photo av-santhosh"><img src="images/dr-santosh-kiran.jpeg" alt=""></span>
-              <span class="av av-photo av-nipun"><img src="images/dr-nipun.jpeg" alt=""></span>
-              <span class="av av-photo av-renuka"><img src="images/dr-renuka.jpeg" alt=""></span>
-            </div>
-            <p><strong>7 specialists</strong><br>Gynaecology, paediatrics, urology, nephrology, orthopaedics, plastic surgery &amp; family medicine</p>
-          </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="hero-collage">
-            <figure class="hc hc-main"><img src="images/Font.jpeg" alt="Vyshali Healthcare clinic entrance, 6th Block, HMT Layout"></figure>
+        <aside class="consult-panel" aria-label="Our consultants">
+          <div class="cp-head">
+            <p class="cp-eyebrow">Our consultants</p>
+            <h2 class="cp-title">7 specialists, one roof</h2>
+            <p class="cp-sub">Tap a doctor to book a consultation.</p>
           </div>
-          <div class="float-card hero-badge">
-            <span class="dot"></span>
-            <div>
-              <strong>OPD today</strong>
-              <span id="today-status">9 AM – 2 PM · 6 – 9 PM</span>
-            </div>
-          </div>
-        </div>
+          <ul class="cp-list">
+              <li><a href="#appointment" class="cp-item cp-gyn" data-doctor="Dr. Vyshali H R (Obstetrics &amp; Gynaecology)">
+                <span class="cp-text"><em>Gynaecology</em><strong>Dr. Vyshali H R</strong><small>MBBS, DGO, DNB, MRCOG (UK)</small></span>
+              </a></li>
+              <li><a href="#appointment" class="cp-item cp-gen" data-doctor="Dr. Channabasavanna G Halasagi (General Physician)">
+                <span class="cp-text"><em>General medicine</em><strong>Dr. Channabasavanna G H</strong><small>MBBS, MD · Diabetologist</small></span>
+              </a></li>
+              <li><a href="#appointment" class="cp-item cp-kid" data-doctor="Dr. Sucharitha Gurram (Paediatrics)">
+                <span class="cp-text"><em>Paediatrics</em><strong>Dr. Sucharitha Gurram</strong><small>MBBS, DCH, DNB</small></span>
+              </a></li>
+              <li><a href="#appointment" class="cp-item cp-uro" data-doctor="Dr. Nipun A C (Urology)">
+                <span class="cp-text"><em>Urology</em><strong>Dr. Nipun A C</strong><small>MBBS, MS, MCh (Urology)</small></span>
+              </a></li>
+              <li><a href="#appointment" class="cp-item cp-neph" data-doctor="Dr. Rajesh Kiran (Nephrology)">
+                <span class="cp-text"><em>Nephrology</em><strong>Dr. Rajesh Kiran</strong><small>MBBS, MD, DNB (Nephrology)</small></span>
+              </a></li>
+              <li><a href="#appointment" class="cp-item cp-ortho" data-doctor="Dr. Santhosh Kiran (Orthopaedics)">
+                <span class="cp-text"><em>Orthopaedics</em><strong>Dr. Santhosh Kiran</strong><small>MBBS, MS (Orthopaedics)</small></span>
+              </a></li>
+              <li><a href="#appointment" class="cp-item cp-plastic" data-doctor="Dr. Renuka Sathyamurthy (Plastic Surgery)">
+                <span class="cp-text"><em>Plastic surgery</em><strong>Dr. Renuka Sathyamurthy</strong><small>MS, MCh (Plastic Surgery)</small></span>
+              </a></li>
+          </ul>
+        </aside>
       </div>
       <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
         <path class="wave-line" d="M0 70 C 360 120, 900 10, 1440 40"/>
@@ -226,38 +204,12 @@
 
     <!-- ABOUT -->
     <section id="about" class="section">
-      <div class="container about-grid">
-        <div class="collage">
-          <img class="collage-a" src="images/gallery-2.jpg" alt="Reception desk at Vyshali Healthcare">
-          <img class="collage-b" src="images/gallery-3.jpg" alt="Vyshali Healthcare clinic building">
-          <div class="collage-stat">
-            <strong>30+</strong>
-            <span>years of combined<br>clinical experience</span>
-          </div>
-        </div>
-        <div class="about-copy">
-          <p class="eyebrow">About Vyshali Healthcare</p>
-          <h2>Caring, unhurried medicine for every stage of life</h2>
-          <p class="lead-sm">Vyshali Healthcare is a neighbourhood multi-speciality clinic in HMT Layout, Vidyaranyapura. Mothers, children and the whole family can see a specialist in one place.</p>
-          <p>Our doctors take the time to listen, explain your condition clearly and plan your care with you, so every visit feels personal.</p>
-          <div class="features">
-            <div class="feature">
-              <span class="feature-icon"><svg class="i"><use href="#i-award"/></svg></span>
-              <div><strong>Highly qualified</strong><span>MRCOG (UK), DNB, MD and DCH specialists</span></div>
-            </div>
-            <div class="feature">
-              <span class="feature-icon"><svg class="i"><use href="#i-clock"/></svg></span>
-              <div><strong>Morning &amp; evening OPD</strong><span>Six days a week, Monday to Saturday</span></div>
-            </div>
-            <div class="feature">
-              <span class="feature-icon"><svg class="i"><use href="#i-users"/></svg></span>
-              <div><strong>Mother &amp; child care</strong><span>Pregnancy to paediatrics in one clinic</span></div>
-            </div>
-            <div class="feature">
-              <span class="feature-icon"><svg class="i"><use href="#i-shield"/></svg></span>
-              <div><strong>Safe &amp; compassionate</strong><span>Clean, modern facility with caring staff</span></div>
-            </div>
-          </div>
+      <div class="container">
+        <div class="photo-gallery">
+          <figure class="pg pg-main"><img src="images/clinic-front.jpg" alt="Vyshali Healthcare clinic building, HMT Layout" loading="lazy"></figure>
+          <figure class="pg"><img src="images/gallery-1.jpg" alt="Clinic waiting area and reception" loading="lazy"></figure>
+          <figure class="pg"><img src="images/gallery-2.jpg" alt="Reception desk at Vyshali Healthcare" loading="lazy"></figure>
+          <figure class="pg pg-wide"><img src="images/gallery-3.jpg" alt="Vyshali Healthcare clinic entrance" loading="lazy"></figure>
         </div>
       </div>
     </section>
@@ -697,6 +649,6 @@
     <svg class="i"><use href="#i-phone"/></svg>
   </a>
 
-  <script src="script.js?v=7"></script>
+  <script src="script.js?v=8"></script>
 </body>
 </html>

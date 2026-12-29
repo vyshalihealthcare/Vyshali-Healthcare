@@ -184,7 +184,7 @@ form.addEventListener("submit", (e) => {
 });
 
 // Reveal-on-scroll
-const revealTargets = document.querySelectorAll(".section-head, .strip-card, .collage, .about-copy, .panel, .doctor, .band-inner, .timings-grid > *, .appt-grid > *, .contact-card, .footer-grid > *");
+const revealTargets = document.querySelectorAll(".section-head, .strip-card, .photo-gallery, .panel, .doctor, .band-inner, .timings-grid > *, .appt-grid > *, .contact-card, .footer-grid > *");
 if ("IntersectionObserver" in window) {
   revealTargets.forEach((el) => {
     el.classList.add("reveal");
