@@ -9,12 +9,17 @@ const CLINIC = {
   whatsapp: "919400777599", // confirm this number uses WhatsApp
 };
 
-// Sessions (24h clock), Monday (1) to Saturday (6). Sunday (0) closed.
-const SESSIONS = [
+// Sessions per weekday (24h clock). 0 = Sunday ... 6 = Saturday.
+const WEEKDAY = [
   { open: 9, close: 14 },
   { open: 18, close: 21 },
 ];
-const OPEN_DAYS = [1, 2, 3, 4, 5, 6];
+const SESSIONS_BY_DAY = {
+  0: [{ open: 9, close: 12 }],
+  1: WEEKDAY, 2: WEEKDAY, 3: WEEKDAY, 4: WEEKDAY, 5: WEEKDAY, 6: WEEKDAY,
+};
+const OPEN_DAYS = Object.keys(SESSIONS_BY_DAY).map(Number).filter((d) => SESSIONS_BY_DAY[d].length);
+const DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -101,23 +106,25 @@ function fmt(h) {
   const title = badge.querySelector("strong");
   const text = document.getElementById("today-status");
 
-  if (!OPEN_DAYS.includes(day)) {
-    badge.classList.add("closed");
-    title.textContent = "Closed today";
-    text.textContent = "Opens Monday at 9:00 AM";
-    return;
-  }
-  const current = SESSIONS.find((s) => hour >= s.open && hour < s.close);
+  const today = SESSIONS_BY_DAY[day] || [];
+  const current = today.find((s) => hour >= s.open && hour < s.close);
   if (current) {
     title.textContent = "Open now";
     text.textContent = `Until ${fmt(current.close)}`;
     return;
   }
   badge.classList.add("closed");
-  const next = SESSIONS.find((s) => hour < s.open);
-  title.textContent = "Closed now";
-  if (next) text.textContent = `Opens today at ${fmt(next.open)}`;
-  else text.textContent = day === 6 ? "Opens Monday at 9:00 AM" : "Opens tomorrow at 9:00 AM";
+  title.textContent = today.length ? "Closed now" : "Closed today";
+  const next = today.find((s) => hour < s.open);
+  if (next) { text.textContent = `Opens today at ${fmt(next.open)}`; return; }
+  for (let i = 1; i <= 7; i++) {
+    const d = (day + i) % 7;
+    const first = (SESSIONS_BY_DAY[d] || [])[0];
+    if (first) {
+      text.textContent = `Opens ${i === 1 ? "tomorrow" : DAY_NAMES[d]} at ${fmt(first.open)}`;
+      break;
+    }
+  }
 })();
 
 // "Book with Dr. X" buttons preselect the doctor
@@ -155,7 +162,7 @@ form.addEventListener("submit", (e) => {
   if (!OPEN_DAYS.includes(selectedDay)) {
     dateInput.closest(".field").classList.add("invalid");
     msg.classList.add("error");
-    msg.textContent = "The clinic is closed on Sundays. Please pick another date.";
+    msg.textContent = "The clinic is closed on that day. Please pick another date.";
     return;
   }
 
@@ -184,11 +191,11 @@ form.addEventListener("submit", (e) => {
 });
 
 // Reveal-on-scroll
-const revealTargets = document.querySelectorAll(".section-head, .strip-card, .photo-gallery, .panel, .doctor, .band-inner, .timings-grid > *, .appt-grid > *, .contact-card, .footer-grid > *");
+const revealTargets = document.querySelectorAll(".section-head, .strip-card, .photo-gallery, .svc, .doctor, .band-inner, .timings-grid > *, .appt-grid > *, .contact-card, .footer-grid > *");
 if ("IntersectionObserver" in window) {
   revealTargets.forEach((el) => {
     el.classList.add("reveal");
-    const sibs = [...el.parentElement.children].filter((c) => c.matches(".panel, .doctor, .footer-grid > *"));
+    const sibs = [...el.parentElement.children].filter((c) => c.matches(".svc, .doctor, .footer-grid > *"));
     const i = sibs.indexOf(el);
     if (i > 0) el.style.transitionDelay = `${i * 90}ms`;
   });
