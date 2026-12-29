@@ -232,7 +232,8 @@ p { margin: 0 0 1em; }
 .dc-tagline::after { content: ""; display: block; width: 64px; height: 4px; margin-top: .8rem; border-radius: 4px; background: linear-gradient(90deg, #ffc2e2, rgba(255,255,255,.3)); }
 .daycare-copy p:not(.eyebrow):not(.dc-tagline) { color: rgba(255,255,255,.88); font-size: 1.22rem; line-height: 1.6; max-width: 32rem; }
 .daycare-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2.2rem; }
-.daycare-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; position: relative; z-index: 1; }
+.daycare-card > * { min-width: 0; }
+.daycare-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; position: relative; z-index: 1; }
 .dc-tile { background: #fff; color: var(--ink); border-radius: 24px; padding: 2rem 1.9rem 1.8rem; min-height: 200px; box-shadow: 0 18px 40px -24px rgba(20,0,50,.6); }
 .dc-icon { width: 64px; height: 64px; border-radius: 18px; display: grid; place-items: center; margin-bottom: 1.2rem; }
 .dc-icon .i { width: 30px; height: 30px; }
@@ -451,7 +452,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 860px) {
-  .daycare-card { grid-template-columns: 1fr; min-height: 0; }
+  .daycare-card { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .dc-tile { min-height: 0; padding: 1.4rem; }
   .dc-tile strong { font-size: 1.3rem; }
   .hero-grid, .timings-grid, .appt-grid { grid-template-columns: 1fr; gap: 3rem; }
@@ -462,6 +463,19 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
   .map { height: 360px; margin-top: 2rem; }
 }
 @media (max-width: 640px) {
+  .daycare-card { padding: 2.2rem 1.3rem 1.5rem; gap: 2rem; border-radius: 24px; }
+  .daycare-card::after { width: 220px; height: 220px; right: -80px; top: -80px; }
+  .daycare-copy .dc-title { font-size: clamp(3rem, 15vw, 3.8rem); }
+  .daycare-copy .dc-tagline { display: block; font-size: 1.25rem; }
+  .daycare-copy p:not(.eyebrow):not(.dc-tagline) { font-size: 1.02rem; }
+  .daycare-actions { margin-top: 1.6rem; gap: .7rem; }
+  .daycare-actions .btn { flex: 1 1 100%; justify-content: center; }
+  .daycare-tiles { gap: .8rem; }
+  .dc-tile { padding: 1.1rem 1rem; border-radius: 18px; }
+  .dc-icon { width: 46px; height: 46px; border-radius: 14px; margin-bottom: .8rem; }
+  .dc-icon .i { width: 22px; height: 22px; }
+  .dc-tile strong { font-size: 1.12rem; }
+  .dc-tile span:last-child { font-size: .86rem; }
   .hide-sm { display: none !important; }
   .topbar-items span:first-child { display: none; }
   .topbar-inner { justify-content: center; }
