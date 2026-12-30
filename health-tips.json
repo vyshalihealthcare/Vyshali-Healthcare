@@ -1,0 +1,66 @@
+[
+  {
+    "date": "2026-12-30",
+    "department": "Family Medicine",
+    "title": "Clean hands, healthier families",
+    "body": "Wash hands with soap and clean water, scrub all surfaces for at least 20 seconds, then rinse and dry. Make handwashing a habit before meals, after using the toilet and after coughing or sneezing.",
+    "source": "CDC — Hand Hygiene FAQ",
+    "url": "https://www.cdc.gov/clean-hands/faq/"
+  },
+  {
+    "date": "2026-12-31",
+    "department": "Obstetrics & Gynaecology",
+    "title": "Keep your antenatal appointments",
+    "body": "Regular antenatal visits allow your healthcare provider to assess your health and your baby's wellbeing, monitor things such as blood pressure and arrange appropriate tests. Discuss an appointment schedule that fits your individual pregnancy.",
+    "source": "WHO — Antenatal care interventions",
+    "url": "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/handbooks/programme-manager-s-handbook-mncah/recommendations-on-interventions-along-life-course/maternal"
+  },
+  {
+    "date": "2027-01-01",
+    "department": "Paediatrics",
+    "title": "Keep your child's vaccine record handy",
+    "body": "Keep your child's immunisation record in a safe place and bring it to healthcare visits. An up-to-date record helps the healthcare team review previous vaccines and advise on the next appropriate vaccination.",
+    "source": "CDC — Childhood vaccination records",
+    "url": "https://www.cdc.gov/vaccines-children/records/"
+  },
+  {
+    "date": "2027-01-02",
+    "department": "Urology",
+    "title": "Do not ignore urinary symptoms",
+    "body": "Burning or pain when passing urine, a frequent urge to urinate or blood in urine can have several causes. Seek advice from a healthcare professional rather than trying to diagnose the issue yourself.",
+    "source": "NIDDK — Bladder infection symptoms",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults/symptoms-causes"
+  },
+  {
+    "date": "2027-01-03",
+    "department": "Nephrology",
+    "title": "Your kidneys and blood pressure are connected",
+    "body": "Diabetes and high blood pressure are common causes of chronic kidney disease. If you have either condition, discuss kidney health and suitable monitoring with your healthcare professional.",
+    "source": "NIDDK — Causes of chronic kidney disease",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/causes"
+  },
+  {
+    "date": "2027-01-04",
+    "department": "Orthopaedics",
+    "title": "Make your home safer from falls",
+    "body": "Keep walking paths clear, secure or remove loose rugs and ensure staircases and corridors are well lit. These simple changes can help reduce trip hazards, especially for older adults.",
+    "source": "CDC — Home fall prevention checklist",
+    "url": "https://www.cdc.gov/steadi/pdf/steadi-brochure-checkforsafety-508.pdf"
+  },
+  {
+    "date": "2027-01-05",
+    "department": "Plastic Surgery",
+    "title": "Protect healing skin",
+    "body": "Scar formation is a natural part of healing after an injury. For wounds or surgical sites, follow your healthcare team's wound-care instructions and ask them when it is appropriate to begin protecting healed skin from the sun.",
+    "source": "American Academy of Dermatology — Wound care and scars",
+    "url": "https://www.aad.org/public/everyday-care/injured-skin/burns/wound-care-minimize-scars"
+  },
+  {
+    "date": "2027-01-06",
+    "department": "Adult & Paediatric Vaccination",
+    "title": "Bring your immunisation records",
+    "body": "Keep vaccination records for adults and children and bring them to healthcare visits. Your clinician can review previous vaccines and advise which immunisations are appropriate for age, health and personal circumstances.",
+    "source": "CDC — Staying up to date with vaccine records",
+    "url": "https://www.cdc.gov/vaccines-adults/recommended-vaccines/keeping-vaccine-records-up-to-date.html"
+  }
+]
