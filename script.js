@@ -140,6 +140,13 @@ const msg = document.getElementById("form-msg");
 const dateInput = document.getElementById("date");
 const todayISO = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
 dateInput.min = todayISO;
+const slotInput = document.getElementById("slot");
+function updateSlots() {
+  const sunday = dateInput.value && new Date(dateInput.value + "T00:00:00").getDay() === 0;
+  slotInput.innerHTML = sunday ? "<option>Morning (9 AM – 12 PM)</option>" : "<option>Morning (9 AM – 2 PM)</option><option>Evening (6 PM – 9 PM)</option>";
+}
+dateInput.addEventListener("change", updateSlots);
+form.addEventListener("reset", () => setTimeout(updateSlots, 0));
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
@@ -176,7 +183,6 @@ form.addEventListener("submit", (e) => {
     `Mobile: ${data.phone}`,
     `Doctor: ${data.doctor}`,
     `Date: ${dateText}, ${data.slot}`,
-    data.reason ? `Reason: ${data.reason}` : "",
   ].filter(Boolean).join("\n");
 
   if (!CLINIC.whatsapp) {
@@ -210,3 +216,4 @@ if ("IntersectionObserver" in window) {
   }, { threshold: 0.12 });
   revealTargets.forEach((el) => io.observe(el));
 }
+

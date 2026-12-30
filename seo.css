@@ -1,0 +1,17 @@
+.speciality-page .service-hero { padding: clamp(2rem,6vw,4rem) 0; }
+.speciality-page .service-hero h1 { max-width:920px; font-size:clamp(2rem,4.5vw,3.5rem); }
+.speciality-page .service-hero .section-sub { max-width:780px; margin-bottom:1.5rem; }
+.speciality-page .service-detail,.speciality-page .service-location { padding:clamp(2rem,5vw,3.5rem) 0; }
+.speciality-page .service-detail .container,.speciality-page .service-location .container { max-width:1000px; }
+.speciality-page .service-detail h2:not(:first-child),.speciality-page .service-location h2:not(:first-child) { margin-top:2rem; }
+.speciality-page .chips { display:flex;flex-wrap:wrap;gap:.55rem;padding:0;list-style:none; }
+.speciality-page .chips li { padding:.55rem .85rem;background:var(--purple-50);border:1px solid var(--line);border-radius:12px; }
+.speciality-page .service-location ul { display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.6rem 1.5rem;list-style:none;padding:0; }
+.speciality-page .service-location ul a { display:block;padding:.7rem;border:1px solid var(--line);border-radius:12px;background:white; }
+.speciality-page .site-footer a { color:inherit; }
+@media(max-width:640px) {
+ .speciality-page .site-header .nav { flex-wrap:wrap;justify-content:center;padding-block:.55rem; }
+ .speciality-page .site-header .brand img { width:56px;height:56px; }
+ .speciality-page .site-header .nav .btn { width:100%; }
+ .speciality-page .hero-actions { align-items:stretch;flex-direction:column; }
+}
