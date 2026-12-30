@@ -1,0 +1,18 @@
+{
+  "name": "वैशाली हेल्थकेयर",
+  "short_name": "वैशाली हेल्थकेयर",
+  "id": "/patient-hi.html",
+  "start_url": "/patient-hi.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f4fa",
+  "theme_color": "#5a1c9a",
+  "lang": "hi",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}

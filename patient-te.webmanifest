@@ -1,0 +1,18 @@
+{
+  "name": "వైశాలి హెల్త్‌కేర్",
+  "short_name": "వైశాలి హెల్త్‌కేర్",
+  "id": "/patient-te.html",
+  "start_url": "/patient-te.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f4fa",
+  "theme_color": "#5a1c9a",
+  "lang": "te",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
