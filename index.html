@@ -108,7 +108,7 @@
   }
 }
   </script>
-</head>
+<style>.patient-entry{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}.patient-entry a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;padding:.5rem .9rem;background:#5a1c9a;color:white;font-weight:700;text-decoration:none}.patient-entry a[lang=kn]{background:white;color:#5a1c9a;border:1px solid #5a1c9a}.patient-entry a:focus-visible{outline:3px solid #9464c9;outline-offset:2px}@media(max-width:640px){.patient-entry a:first-child{flex:1}}</style></head>
 <body>
 
   <!-- Icon sprite -->
@@ -188,7 +188,7 @@
               </div>
             </div>
           </div>
-          <div class="hero-actions">
+          <div class="patient-entry" aria-label="Patient portal"><a href="/patient.html">Patient app · Book &amp; find doctors</a><a href="/patient-kn.html" lang="kn">ಕನ್ನಡ</a></div><div class="hero-actions">
             <a href="#appointment" class="btn btn-lg">Book an appointment<svg class="i"><use href="#i-arrow"/></svg></a>
             <div class="btn btn-lg btn-ghost call-pair"><svg class="i"><use href="#i-phone"/></svg><a href="tel:+919400777599">94007 77599</a><span aria-hidden="true"></span><a href="tel:+919400777199">94007 77199</a></div>
           </div>
@@ -788,5 +788,6 @@
   <script src="health-tips.js" defer></script>
 </body>
 </html>
+
 
 
