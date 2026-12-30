@@ -1,0 +1,18 @@
+{
+  "name": "ವೈಶಾಲಿ ಹೆಲ್ತ್‌ಕೇರ್",
+  "short_name": "ವೈಶಾಲಿ",
+  "id": "/patient-kn.html",
+  "start_url": "/patient-kn.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f4fa",
+  "theme_color": "#5a1c9a",
+  "lang": "kn",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
